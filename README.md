@@ -70,17 +70,7 @@ Which IP to enter:
 If your ISP puts you behind CGNAT, port forwarding will not work. Use a
 VPN/tunnel such as Tailscale instead.
 
-## How it works
 
-- **Server:** the main thread waits for the shutdown command, one daemon thread
-  accepts new connections, and each client gets its own daemon thread that
-  waits on `recv()` and broadcasts what it receives.
-- **Client:** one thread listens to the server and prints messages, another
-  reads what you type. `prompt_toolkit` keeps the prompt at the bottom while
-  incoming messages print above it.
-- **Protocol:** plain text over TCP. After connecting, the server sends `NICK`,
-  the client replies with its username, and chat lines look like `name: text`.
-  Joins and leaves are plain-text notices.
 
 ## Limitations
 
@@ -93,9 +83,10 @@ VPN/tunnel such as Tailscale instead.
 
 ## Ideas for later
 
-- Newline-delimited messages
-- An `ERROR` flag to reject duplicate usernames
-- Private messages and a `/users` command
+- Build a GUI
+- Implement a Database
+- Private messages
+
 
 ## License
 
