@@ -10,16 +10,11 @@ A multi-client chat that runs in the terminal, built with raw TCP sockets and th
 - Message prompt pinned to the bottom of the terminal
 - Clean shutdown: `SERVER SHUTDOWN` on the server, `/quit` on the client
 
-## Requirements
-
-- Python 3.8 or newer
-- The server uses only the standard library
-- The client needs [`prompt_toolkit`](https://pypi.org/project/prompt-toolkit/)
 
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/python-terminal-chat.git
+git clone https://github.com/the-angry-mob/Termchat.git
 cd python-terminal-chat
 pip install --break-system-packages -r requirements.txt
 ```
