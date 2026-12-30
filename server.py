@@ -153,7 +153,7 @@ def main():
         server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
         server.bind((IP, PORT))
         server.listen()
-        print(f"Server running on {IP}:{PORT}")
+        print(f"Server running on port: {PORT}")
         threading.Thread(target=receive, args=(server,), daemon=True).start()
         while input() != "SERVER SHUTDOWN":
             pass
